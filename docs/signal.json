@@ -1,8 +1,9 @@
 {
- "updated": "2026-12-01T10:07:19.128158+00:00",
+ "updated": "2026-12-01T20:18:32.172770+00:00",
  "confirmed_date": "2026-11-30",
  "alloc": "BRK.B",
  "why": "觸發：BRK.B 回看報酬較強（投票 BRK.B 2 : Nasdaq 1）",
- "prov_alloc": null,
- "lock": ""
+ "prov_alloc": "50% TQQQ ＋ 50% BRK.B",
+ "lock": "",
+ "warned": "2026-12-01"
 }
