@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T18:37:02.487947+00:00",
- "confirmed_date": "2026-12-07",
+ "updated": "2026-12-09T00:18:31.123214+00:00",
+ "confirmed_date": "2026-12-08",
  "alloc": "BRK.B",
  "why": "未觸發（日差距未超過門檻），維持原狀態",
- "prov_alloc": "BRK.B",
+ "prov_alloc": null,
  "lock": "",
  "warned": "2026-12-04"
 }
