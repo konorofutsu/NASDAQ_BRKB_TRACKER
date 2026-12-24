@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-24T01:43:54.244505+00:00",
- "confirmed_date": "2026-12-22",
+ "updated": "2026-12-24T13:58:41.817552+00:00",
+ "confirmed_date": "2026-12-23",
  "alloc": "50% TQQQ ＋ 50% BRK.B",
- "why": "觸發：Nasdaq 回看報酬較強（投票 BRK.B 1 : Nasdaq 2）；Nasdaq 低於均線且高波動 → TQQQ 改 BRK.B；站上 MA20 但仍低於 MA200 → 反彈小注 50% TQQQ",
+ "why": "未觸發（日差距未超過門檻），維持原狀態；Nasdaq 低於均線且高波動 → TQQQ 改 BRK.B；站上 MA20 但仍低於 MA200 → 反彈小注 50% TQQQ",
  "prov_alloc": null,
  "lock": "",
  "warned": "2026-12-17"
